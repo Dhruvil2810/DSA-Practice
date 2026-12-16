@@ -48,29 +48,60 @@
 
 
 
+// #include <iostream>
+// #include<vector>
+// using namespace std;
+// int main() {
+
+//     vector<int> chalk ={5,1,5};
+//     int k = 22;
+
+//     long long sum = 0;
+//     for(int c: chalk){
+//         sum+=c;
+//     }
+
+//     k %= sum;
+
+//     for(int i = 0; i<chalk.size(); i++){
+//         if(k<chalk[i]){
+//             cout<<i<<endl;
+//             break;
+//         }
+//         k-=chalk[i];
+//     }
+
+//     return 0;
+// }
+
+
+
 #include <iostream>
 #include<vector>
+#include <algorithm>
 using namespace std;
 int main() {
 
-    vector<int> chalk ={5,1,5};
-    int k = 22;
+    vector<int> nums = {5, 2, 8, 1, 3};
 
-    long long sum = 0;
-    for(int c: chalk){
-        sum+=c;
+    // vector<pair<int,int>> nums = {
+    //     {2, 50},
+    //     {1, 90},
+    //     {2, 20},
+    //     {1, 30}
+    // };
+
+    sort(nums.begin() ,nums.end(), greater<int>());
+
+    // sort(nums.begin() ,nums.end(), greater<pair<int,int>>());
+
+    // for(int i = 0; i<nums.size() ; i++){
+    //     cout<<nums[i].first<<", "<<nums[i].second<<endl;
+    // }
+
+    for(int i = 0; i<nums.size() ; i++){
+        cout<<nums[i]<<" ";
     }
-
-    k %= sum;
-
-    for(int i = 0; i<chalk.size(); i++){
-        if(k<chalk[i]){
-            cout<<i<<endl;
-            break;
-        }
-        k-=chalk[i];
-    }
-
     return 0;
 }
 
